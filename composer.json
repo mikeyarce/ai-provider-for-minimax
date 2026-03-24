@@ -1,0 +1,22 @@
+{
+	"name": "mikeyarce/ai-provider-for-minimax",
+	"description": "Minimax AI provider for the WordPress AI Client.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require-dev": {
+		"automattic/vipwpcs": "^3.0",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"php-stubs/wordpress-stubs": "^6.7",
+		"slevomat/coding-standard": "^8.0"
+	},
+	"scripts": {
+		"lint": "phpcs",
+		"lint:fix": "phpcbf"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	}
+}

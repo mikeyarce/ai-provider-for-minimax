@@ -1,0 +1,10 @@
+.DS_Store
+.distignore
+.git
+.github
+.phpcs.xml.dist
+.vscode
+assets
+composer.json
+composer.lock
+vendor
