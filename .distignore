@@ -1,10 +1,12 @@
 .DS_Store
 .distignore
 .git
+.gitignore
 .github
+.phpcs-cache.json
 .phpcs.xml.dist
 .vscode
-assets
+/assets
 composer.json
 composer.lock
 vendor

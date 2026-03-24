@@ -61,6 +61,20 @@ Minimax operates two separate API endpoints: the international endpoint (`api.mi
 
 `define( 'MINIMAX_USE_CHINA_ENDPOINT', true );`
 
+== External Services ==
+
+This plugin sends data to the Minimax API to perform text generation. Requests are made when WordPress AI features such as content generation, excerpt generation, or title generation are used.
+
+= Minimax API =
+
+Data (including post content, prompts, and any other text sent to the AI) is transmitted to Minimax's servers:
+
+* International endpoint: `https://api.minimax.io`
+* China endpoint: `https://api.minimaxi.com` (only when `MINIMAX_USE_CHINA_ENDPOINT` is defined as `true`)
+
+* [Terms of Service](https://www.minimax.io/platform/protocol/terms-of-service)
+* [Privacy Policy](https://platform.minimax.io/protocol/privacy-policy)
+
 == Changelog ==
 
 = 0.1.0 =
